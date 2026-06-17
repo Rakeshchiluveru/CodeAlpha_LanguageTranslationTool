@@ -44,7 +44,7 @@ CodeAlpha_LanguageTranslationTool
 
 1. Clone the repository
 
-git clone https://github.com/yourusername/CodeAlpha_LanguageTranslationTool.git
+git clone https://github.com/Rakeshchiluveru/CodeAlpha_LanguageTranslationTool.git
 
 2. Navigate to project folder
 
